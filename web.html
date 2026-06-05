@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Web Development Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Development Learning Hub</h1>
+        <p>Learn HTML, CSS and JavaScript through practical examples.</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" placeholder="Enter Name">
+
+                <input type="email" id="email" placeholder="Enter Email">
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="card">
+
+            <h2>To-Do List</h2>
+
+            <div class="task-header">
+                <div class="task-summary">
+                    <span id="taskCount">0 tasks</span>
+                    <span id="completedCount">0 done</span>
+                </div>
+                <button type="button" class="secondary-btn" id="clearCompleted" onclick="clearCompletedTasks()">
+                    Clear Completed
+                </button>
+            </div>
+
+            <form id="taskForm" class="task-input-form">
+                <input type="text" id="taskInput" placeholder="Enter Task and press Enter">
+                <button type="submit">
+                    Add Task
+                </button>
+            </form>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
